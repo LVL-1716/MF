@@ -1,0 +1,161 @@
+/* Estilos globais do Pedido */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+  background: #f5f5f5;
+}
+
+.pedido-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f5f5;
+}
+
+.pedido-header {
+  background: white;
+  padding: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pedido-header h2 {
+  font-size: 24px;
+  color: #333;
+  margin: 0;
+}
+
+.contador-itens {
+  background: #667eea;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pedido-conteudo {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.pedido-vazio {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  color: #999;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.pedido-vazio p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.pedido-subtexto {
+  font-size: 14px;
+  color: #bbb;
+}
+
+.pedido-lista {
+  background: white;
+  border-radius: 8px;
+  margin: 16px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.pedido-footer {
+  background: white;
+  padding: 16px;
+  border-top: 1px solid #e0e0e0;
+  margin: 16px;
+  border-radius: 8px;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.resumo-pedido {
+  margin-bottom: 16px;
+}
+
+.linha-total,
+.linha-taxa,
+.linha-final {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.linha-final {
+  border-top: 2px solid #e0e0e0;
+  padding-top: 12px;
+  margin-top: 12px;
+  font-size: 16px;
+  color: #333;
+}
+
+.linha-final strong {
+  color: #667eea;
+}
+
+.pedido-acoes {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-limpar,
+.btn-confirmar {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  font-size: 14px;
+}
+
+.btn-limpar {
+  background: #f0f0f0;
+  color: #666;
+}
+
+.btn-limpar:hover {
+  opacity: 0.8;
+}
+
+.btn-confirmar {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn-confirmar:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .pedido-container {
+    min-height: auto;
+  }
+
+  .pedido-header {
+    padding: 16px;
+  }
+
+  .pedido-header h2 {
+    font-size: 20px;
+  }
+}

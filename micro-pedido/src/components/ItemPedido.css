@@ -1,0 +1,70 @@
+/* Estilos para o item do pedido */
+.item-pedido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid #e0e0e0;
+  background: white;
+  transition: background-color 0.2s;
+}
+
+.item-pedido:hover {
+  background-color: #fafafa;
+}
+
+.item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.item-nome {
+  margin: 0 0 4px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.item-detalhes {
+  margin: 0;
+  font-size: 12px;
+  color: #999;
+}
+
+.item-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: 12px;
+}
+
+.item-total {
+  font-weight: 700;
+  color: #667eea;
+  min-width: 70px;
+  text-align: right;
+  font-size: 14px;
+}
+
+.btn-remover {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  transition: opacity 0.2s;
+}
+
+.btn-remover:hover {
+  opacity: 0.9;
+}
+
+.btn-remover:active {
+  opacity: 0.8;
+}

@@ -1,0 +1,148 @@
+/* Estilos globais do Container */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+.container-app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: white;
+}
+
+/* Header do Container */
+.container-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.header-content h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.header-content p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Main Layout */
+.container-main {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* Seção do Cardápio */
+.secao-cardapio {
+  flex: 2;
+  overflow-y: auto;
+  border-right: 1px solid #e0e0e0;
+}
+
+/* Seção do Pedido - Sidebar */
+.secao-pedido {
+  flex: 1;
+  overflow-y: auto;
+  background: #fafafa;
+  min-width: 320px;
+}
+
+/* Loading Spinner */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  color: #999;
+  gap: 16px;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #f0f0f0;
+  border-top-color: #667eea;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Footer */
+.container-footer {
+  background: #f5f5f5;
+  border-top: 1px solid #e0e0e0;
+  padding: 20px;
+  text-align: center;
+  font-size: 12px;
+  color: #999;
+}
+
+.container-footer p {
+  margin: 4px 0;
+}
+
+/* Responsivo - Tablets e Mobile */
+@media (max-width: 1024px) {
+  .container-main {
+    flex-direction: column;
+  }
+
+  .secao-cardapio {
+    flex: 1;
+    border-right: none;
+    border-bottom: 1px solid #e0e0e0;
+  }
+
+  .secao-pedido {
+    flex: 0 0 auto;
+    max-height: 50vh;
+    min-width: unset;
+  }
+
+  .header-content h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .container-header {
+    padding: 20px 16px;
+  }
+
+  .header-content h1 {
+    font-size: 22px;
+  }
+
+  .header-content p {
+    font-size: 12px;
+  }
+
+  .secao-pedido {
+    max-height: 40vh;
+  }
+}
